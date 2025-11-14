@@ -720,8 +720,6 @@ def configure(
             _print_success(f"Configured request header allowlist with {len(headers)} headers")
         else:
             _handle_error("Empty request header allowlist provided")
-    else:
-        request_header_config = config_manager.prompt_request_header_allowlist()
 
     if disable_memory:
         memory_mode_value = "NO_MEMORY"
